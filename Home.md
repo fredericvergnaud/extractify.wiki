@@ -86,7 +86,7 @@ By hovering over the elements of the HTML structure on the left, you identify th
 
 ![Localize HTML and CSS structure you target](http://www.csi.mines-paristech.fr/extractify/004_add_row_with_tag_and_class_4.png)
 
-In this example, the desired line is identified by the HTML tag `<li>` whose CSS class is "row". All you have to do is enter this information in the Extractify interface and click on "Add row": 
+In this example, the desired line is identified by the HTML tag `<li>` whose CSS class is `row` (in HTML, we write the tag, then a dot, then the class name, ie here li.row). All you have to do is enter this information in the Extractify interface and click on "Add row": 
 
 ![Enter HTML and CSS structure you target](http://www.csi.mines-paristech.fr/extractify/004_add_row_with_tag_and_class.png)
 
