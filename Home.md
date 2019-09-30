@@ -90,3 +90,36 @@ In this example, the desired line is identified by the HTML tag <li> whose CSS c
 
 ![Enter HTML and CSS structure you target](http://www.csi.mines-paristech.fr/extractify/004_add_row_with_tag_and_class.png)
 
+## 5. Adding columns
+
+Adding columns follows the same principle as adding rows, either automatically or manually, except that you must enter a column title: 
+
+![Adding colums](http://www.csi.mines-paristech.fr/extractify/006_add_col_3.png)
+
+Then you can: 
+1) Click directly on the "Add column" button to select the columns automatically;
+2) Enter the HTML tag with its CSS class and click on "Add column" to select the columns manually.
+
+![Columns added](http://www.csi.mines-paristech.fr/extractify/007_added_col_effects.png)
+![Columns added : effects on Extractify](http://www.csi.mines-paristech.fr/extractify/007_added_col.png)
+
+## 6. Adding a lower level _via_ depth links
+
+In order to add a lower level, you must first collect links to this lower level: these are depth links.
+By clicking on "Add depth link", the selection procedure is the same as for a column, in automatic or manual mode, except that you are restricted to selecting a hyperlink.
+Once you have collected your depth links, click on "Add level", taking care to select a url that will point to a page containing pagination links if you expect to find any:
+
+![Create a lower level from a hyperlink](http://www.csi.mines-paristech.fr/extractify/009_create_new_level_2.png)
+
+Choose a url to a lower level among the collected urls, then click on "Select this url" to display the dialog for adding a lower level: 
+
+![Create a lower level : choose the level type](http://www.csi.mines-paristech.fr/extractify/009_create_new_level_3.png)
+![Create a lower level : new level created](http://www.csi.mines-paristech.fr/extractify/010_new_level_created.png)
+
+## 7. Adding a pagination
+
+You may want to scrape pages of the same level, but located at different addresses accessible via pagination links. You can do this by clicking on "Select Pagination" which follows the same principle as adding rows or columns, either automatically or manually.
+
+## 7. Appendices
+
+Extractify supports selectors identical to CSS (or jquery): 
