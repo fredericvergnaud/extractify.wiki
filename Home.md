@@ -123,3 +123,34 @@ You may want to scrape pages of the same level, but located at different address
 ## 7. Appendices
 
 Extractify supports selectors identical to CSS (or jquery): 
+
+### Selector overview
+
+    * tagname: find elements by tag, e.g. `a`
+    * #id: find elements by ID, e.g. `#id_name`
+    * .class: find elements by class name, e.g. `.class_name`
+    * [attribute]: elements with attribute, e.g. `[href]`
+    * [^attr]: elements with an attribute name prefix, e.g. `[^data-]` finds elements with HTML5 dataset attributes
+    * [attr=value]: elements with attribute value, e.g. `[width=500]` (also quotable, like [data-name='launch sequence'])
+    * [attr^=value], [attr$=value], [attr*=value]: elements with attributes that start with, end with, or contain the value, e.g. `[href*=/path/]`
+    
+### Selector combinations
+
+    * el#id: elements with ID, e.g. `div#id_name`
+    * el.class: elements with class, e.g. `div.class_name`
+    * el[attr]: elements with attribute, e.g. `a[href]`
+    * Any combination, e.g. `a[href].highlight`
+    * ancestor child: child elements that descend from ancestor, e.g. `.body p` finds p elements anywhere under a block with class "body"
+    * parent > child: child elements that descend directly from parent, e.g. `div.content > p` finds p elements;
+    * el, el, el: group multiple selectors, find unique elements that match any of the selectors; e.g. `div.class_name, div.other_class_name`
+
+### Pseudo selectors
+
+    * :has(selector): find elements that contain elements matching the selector; e.g. `div:has(p)`
+    :not(selector): find elements that do not match the selector; e.g. div:not(.logo)
+    :contains(text): find elements that contain the given text. The search is case-insensitive; e.g. p:contains(jsoup)
+    :containsOwn(text): find elements that directly contain the given text
+    :matches(regex): find elements whose text matches the specified regular expression; e.g. div:matches((?i)login)
+    :matchesOwn(regex): find elements whose own text matches the specified regular expression
+    Note that the above indexed pseudo-selectors are 0-based, that is, the first element is at index 0, the second at 1, etc
+
