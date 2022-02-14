@@ -41,7 +41,7 @@ Thus, scrapping a web page displaying links to forums will be like scrapping 3 l
 
 ## 2. Presentation of the interface
 
-![Interface diagram](img/schema_interface_extractify.png)
+![Interface diagram](img/schema_interface_extractify_2.png)
 
 ## 3. Opening
 Click on the plugin icon in the chrome extension bar:
