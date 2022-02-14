@@ -44,7 +44,7 @@ Thus, scrapping a web page displaying links to forums will be like scrapping 3 l
 ![Interface diagram](img/schema_interface_extractify_2.png)
 
 ## 3. Opening
-Click on the plugin icon in the chrome extension bar:
+Click on the plugin icon in the chromium extension bar:
 
 ![Opening Extractify](http://www.csi.mines-paristech.fr/extractify/002_icon_2.png)
 
@@ -52,43 +52,53 @@ The plugin opens on the dialog for adding level 0. You can:
 
 1) Add a level: then enter a level type (required) and click on "Select this level type":
 
-![Select a level type](http://www.csi.mines-paristech.fr/extractify/001_select_level_type_3.png)
+![Select a level type](img/select_level_type.png)
 
-2) Open a json file previously saved with Extractify: Click on "Cancel" then on "deJSONize" and select the desired file.
+2) Or open a json file previously saved with Extractify: Click on "Cancel" then on "deJSONize" and select the desired file.
 
 ## 4. Adding rows
 
-![Add a row](http://www.csi.mines-paristech.fr/extractify/003_add_row.png)
-
 When you have created level 0, you can add a new line by clicking on "Add row".
 
-![Add a row dialog](http://www.csi.mines-paristech.fr/extractify/003_add_row_3.png)
+![Add a row](img/add_row_button.png)
 
-When the dialogue opens, you can:
+It opens the selection row dialog.
+
+![Add a row dialog](img/add_row_dialog.png)
+
+When the dialog opens, you can:
 
 1) Click directly on the "Add row" button to select the lines automatically: then move your mouse over the web page of your browser and select a line by clicking a highlighted area when hovering over the HTML structure of the page:
 
-![Select a row automatically](http://www.csi.mines-paristech.fr/extractify/004_add_row_effects_3.png)
+![Select a row automatically](img/automatic_row_selection.png)
 
 On click, the identical lines, i. e. lines that have the same HTML and CSS structure, are also highlighted:
 
-![Automatically selected row](http://www.csi.mines-paristech.fr/extractify/004_add_row_effects_4.png)
+![Automatically selected row](img/automatic_row_selection_2.png)
 
 And the Extractify interface is updated:
 
-![Automatically selected row : effects on Extractify](http://www.csi.mines-paristech.fr/extractify/005_added_row.png)
+![Automatically selected row : effects on Extractify](img/automatic_row_selection_3.png)
 
-2) Enter the HTML tag with its CSS class and click on "Add row" to select the lines manually. In this case, you can use the Chrome HTML inspector you find by right-clicking on the element you are looking for, then "Inspect":
+2) Or Enter the HTML tag with its CSS selector and click on "Add row" to select the lines manually. In this case, you can use the Chromium HTML inspector you find by right-clicking on the element you are looking for, then "Inspect":
 
-![Inspect webpage HTML and CSS structure](http://www.csi.mines-paristech.fr/extractify/004_add_row_with_tag_and_class_2.png)
+![Inspect webpage HTML and CSS structure](img/manual_row_selection.png)
 
-By hovering over the elements of the HTML structure on the left, you identify the desired line and the CSS class that relies on it:
+By hovering over the elements of the HTML structure on the left of the inspector, you identify the desired line and the CSS class that relies on it:
 
-![Localize HTML and CSS structure you target](http://www.csi.mines-paristech.fr/extractify/004_add_row_with_tag_and_class_4.png)
+![Localize HTML and CSS structure you target](img/manual_row_selection_2.png)
 
-In this example, the desired line is identified by the HTML tag `<li>` whose CSS class is `row` (in HTML, we write the tag, then a dot, then the class name, ie here `li.row`). All you have to do is enter this information in the Extractify interface and click on "Add row":
+In this example, the desired line is identified by the HTML tag `<tr>` whose CSS class is `roweven` (in HTML, we write the tag, then a dot, then the class name, ie here `tr.roweven`). All you have to do is enter this information in the Extractify interface and click on "Add row":
 
-![Enter HTML and CSS structure you target](http://www.csi.mines-paristech.fr/extractify/004_add_row_with_tag_and_class.png)
+![Enter HTML and CSS structure you target](img/manual_row_selection_3.png)
+
+Unfortunately, in this example, only every second line has been highlighted.
+
+![Result of HTML and CSS wrong targeting](img/manual_row_selection_4.png)
+
+The solution here is to use the HTML attribute selector "class*=" which means "whose class contains the text ...". This is equivalent to writing :
+
+![Enter HTML and CSS structure you target](img/manual_row_selection_5.png)
 
 ## 5. Adding columns
 
