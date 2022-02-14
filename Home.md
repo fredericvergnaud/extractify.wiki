@@ -80,7 +80,7 @@ And the Extractify interface is updated:
 
 ![Automatically selected row : effects on Extractify](img/automatic_row_selection_3.png)
 
-2) Or Enter the HTML tag with its CSS selector and click on "Add row" to select the lines manually. In this case, you can use the Chromium HTML inspector you find by right-clicking on the element you are looking for, then "Inspect":
+2) Or Enter a CSS selector and click on "Add row" to select the lines manually. In this case, you can use the Chromium HTML inspector you find by right-clicking on the element you are looking for, then "Inspect":
 
 ![Inspect webpage HTML and CSS structure](img/manual_row_selection.png)
 
@@ -96,22 +96,30 @@ Unfortunately, in this example, only every second line has been highlighted.
 
 ![Result of HTML and CSS wrong targeting](img/manual_row_selection_4_2.png)
 
-The solution here is to use the HTML attribute selector `class*=` which means "whose class contains the text ...". This is equivalent to writing :
+The solution here is to use the CSS attribute selector `class*=` which means "whose class contains the text ...". You can now write :
 
 ![Enter HTML and CSS structure you target](img/manual_row_selection_5.png)
 
+And all the desired lines are well highlighted.
+
+![Result of HTML and CSS targeting](img/manual_row_selection_6.png)
+
 ## 5. Adding columns
 
-Adding columns follows the same principle as adding rows, either automatically or manually, except that you must enter a column title:
+Adding columns follows the same principle as adding rows, either automatically or manually. Click on the "Add column" button within a row line.
 
-![Adding colums](http://www.csi.mines-paristech.fr/extractify/006_add_col_3.png)
+![Adding colums](img/add_column.png)
 
-Then you can:
+Then enter a column title.
+
+![Adding colums](img/add_column_2.png)
+
+Here you can:
 1) Click directly on the "Add column" button to select the columns automatically;
-2) Enter the HTML tag with its CSS class and click on "Add column" to select the columns manually.
+2) Enter the CSS selector and click on "Add column" to select the columns manually.
 
-![Columns added](http://www.csi.mines-paristech.fr/extractify/007_added_col_effects.png)
-![Columns added : effects on Extractify](http://www.csi.mines-paristech.fr/extractify/007_added_col.png)
+![Columns added](img/add_column_3.png)
+![Columns added : effects on Extractify](img/add_column_4.png)
 
 ## 6. Adding a lower level _via_ depth links
 
