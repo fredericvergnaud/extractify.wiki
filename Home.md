@@ -60,7 +60,7 @@ The plugin opens on the dialog for adding level 0. You can:
 
 When you have created level 0, you can add a new line by clicking on "Add row".
 
-![Add a row](img/add_row_button.png)
+![Add a row](img/add_row_button_2.png)
 
 It opens the selection row dialog.
 
