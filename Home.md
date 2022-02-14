@@ -23,25 +23,25 @@ What it does not allow: everything else!
 
 From a technical point of view, Extractify uses the identification of HTML elements within the structure of a web page to extract the data. To find these HTML elements, called tags, Extractify relies on the CSS code (style sheets) that will manage their formatting (see the selection possibilities in appendices).
 
-Conceptually, for Extractify, the level is the depth of a page. The page on which you are going to run the plugin for the first time will be level 0. The deeper pages that can be reached by hyperlinks will therefore be at levels -1, then -2, then -3 ...etc. 
+Conceptually, for Extractify, the level is the depth of a page. The page on which you are going to run the plugin for the first time will be level 0. The deeper pages that can be reached by hyperlinks will therefore be at levels -1, then -2, then -3 ...etc.
 
 On each page, Extractify considers that the data you want to extract is structured in rows and columns, i.e. in the form of a table. You will therefore first have to select rows, then columns within these rows.
 Then, you can select pagination links, i. e. links to pages of equivalent depth to the observed page and structured in the same way as the observed page.
 
 Finally, you can add a lower level by selecting links to this lower level that will be located within the lines already selected.
 
-Extractify was initially developed to extract conversational data from online forums. 
-Using such a typical example of its use, you will start by running Extractify on the page that will display all the forums to be scrapped as links. This page will be considered as level 0. 
-Each link on this page, leading to each forum, will be a link to a lower level (level -1) of that forum. This lower level will display the topics. 
-Then each link to each topic will itself be a link to a lower level (level -2) of that topic. This lower level will display the messages. 
-Thus, scrapping a web page displaying links to forums will be like scrapping 3 levels of depth: 
+Extractify was initially developed to extract conversational data from online forums.
+Using such a typical example of its use, you will start by running Extractify on the page that will display all the forums to be scrapped as links. This page will be considered as level 0.
+Each link on this page, leading to each forum, will be a link to a lower level (level -1) of that forum. This lower level will display the topics.
+Then each link to each topic will itself be a link to a lower level (level -2) of that topic. This lower level will display the messages.
+Thus, scrapping a web page displaying links to forums will be like scrapping 3 levels of depth:
 1) Level 0 : the page displaying the forums, from which, in addition to the forum link, we can extract the forum title, its number of views, its number of responses...etc.
 2) Level -1 : the pages displaying the topics of these forums, from which, in addition to the topic links, we will be able to extract the title of the topic, its number of views, its number of responses ...etc.
 3) Level -2 : the pages displaying the messages of these topics, from which we can extract the author's name, the date of the message, the message ...etc.
 
 ## 2. Presentation of the interface
 
-![Interface diagram](http://www.csi.minesparis.psl.eu/extractify/schema_interface_extractify.png)
+![Interface diagram](img/schema_interface_extractify.png)
 
 ## 3. Opening
 Click on the plugin icon in the chrome extension bar:
@@ -64,17 +64,17 @@ When you have created level 0, you can add a new line by clicking on "Add row".
 
 ![Add a row dialog](http://www.csi.mines-paristech.fr/extractify/003_add_row_3.png)
 
-When the dialogue opens, you can: 
+When the dialogue opens, you can:
 
 1) Click directly on the "Add row" button to select the lines automatically: then move your mouse over the web page of your browser and select a line by clicking a highlighted area when hovering over the HTML structure of the page:
 
 ![Select a row automatically](http://www.csi.mines-paristech.fr/extractify/004_add_row_effects_3.png)
 
-On click, the identical lines, i. e. lines that have the same HTML and CSS structure, are also highlighted: 
+On click, the identical lines, i. e. lines that have the same HTML and CSS structure, are also highlighted:
 
 ![Automatically selected row](http://www.csi.mines-paristech.fr/extractify/004_add_row_effects_4.png)
 
-And the Extractify interface is updated: 
+And the Extractify interface is updated:
 
 ![Automatically selected row : effects on Extractify](http://www.csi.mines-paristech.fr/extractify/005_added_row.png)
 
@@ -86,17 +86,17 @@ By hovering over the elements of the HTML structure on the left, you identify th
 
 ![Localize HTML and CSS structure you target](http://www.csi.mines-paristech.fr/extractify/004_add_row_with_tag_and_class_4.png)
 
-In this example, the desired line is identified by the HTML tag `<li>` whose CSS class is `row` (in HTML, we write the tag, then a dot, then the class name, ie here `li.row`). All you have to do is enter this information in the Extractify interface and click on "Add row": 
+In this example, the desired line is identified by the HTML tag `<li>` whose CSS class is `row` (in HTML, we write the tag, then a dot, then the class name, ie here `li.row`). All you have to do is enter this information in the Extractify interface and click on "Add row":
 
 ![Enter HTML and CSS structure you target](http://www.csi.mines-paristech.fr/extractify/004_add_row_with_tag_and_class.png)
 
 ## 5. Adding columns
 
-Adding columns follows the same principle as adding rows, either automatically or manually, except that you must enter a column title: 
+Adding columns follows the same principle as adding rows, either automatically or manually, except that you must enter a column title:
 
 ![Adding colums](http://www.csi.mines-paristech.fr/extractify/006_add_col_3.png)
 
-Then you can: 
+Then you can:
 1) Click directly on the "Add column" button to select the columns automatically;
 2) Enter the HTML tag with its CSS class and click on "Add column" to select the columns manually.
 
@@ -111,7 +111,7 @@ Once you have collected your depth links, click on "Add level", taking care to s
 
 ![Create a lower level from a hyperlink](http://www.csi.mines-paristech.fr/extractify/009_create_new_level_2.png)
 
-Choose a url to a lower level among the collected urls, then click on "Select this url" to display the dialog for adding a lower level: 
+Choose a url to a lower level among the collected urls, then click on "Select this url" to display the dialog for adding a lower level:
 
 ![Create a lower level : choose the level type](http://www.csi.mines-paristech.fr/extractify/009_create_new_level_3.png)
 ![Create a lower level : new level created](http://www.csi.mines-paristech.fr/extractify/010_new_level_created.png)
@@ -122,7 +122,7 @@ You may want to scrape pages of the same level, but located at different address
 
 ## 7. Appendices
 
-Extractify supports selectors identical to CSS (or jquery): 
+Extractify supports selectors identical to CSS (or jquery):
 
 ### Selector overview
 
@@ -133,7 +133,7 @@ Extractify supports selectors identical to CSS (or jquery):
 * [^attr]: elements with an attribute name prefix, e.g. `[^data-]` finds elements with HTML5 dataset attributes
 * [attr=value]: elements with attribute value, e.g. `[width=500]` (also quotable, like [data-name='launch sequence'])
 * [attr^=value], [attr$=value], [attr*=value]: elements with attributes that start with, end with, or contain the value, e.g. `[href*=/path/]`
-    
+
 ### Selector combinations
 
 * el#id: elements with ID, e.g. `div#id_name`
