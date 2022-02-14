@@ -119,6 +119,7 @@ Here you can:
 2) Enter the CSS selector and click on "Add column" to select the columns manually.
 
 ![Columns added](img/add_column_3.png)
+
 ![Columns added : effects on Extractify](img/add_column_4.png)
 
 ## 6. Adding a lower level _via_ depth links
