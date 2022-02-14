@@ -1,6 +1,6 @@
 # Presentation
 
-Extractify is a free extension for Chrome, developed in JavaScript under Atom, whose purpose is to scrape structured data on the web. It is particularly designed for collecting comments or online conversations such as forums.
+Extractify is a free extension for Chromium, developed in JavaScript under Atom, whose purpose is to scrape structured data on the web. It is particularly designed for collecting comments or online conversations such as forums.
 
 It allows you to:
 
