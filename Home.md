@@ -96,7 +96,7 @@ Unfortunately, in this example, only every second line has been highlighted.
 
 ![Result of HTML and CSS wrong targeting](img/manual_row_selection_4_2.png)
 
-The solution here is to use the HTML attribute selector "class*=" which means "whose class contains the text ...". This is equivalent to writing :
+The solution here is to use the HTML attribute selector `class*=` which means "whose class contains the text ...". This is equivalent to writing :
 
 ![Enter HTML and CSS structure you target](img/manual_row_selection_5.png)
 
