@@ -94,7 +94,7 @@ In this example, the desired line is identified by the HTML tag `<tr>` whose CSS
 
 Unfortunately, in this example, only every second line has been highlighted.
 
-![Result of HTML and CSS wrong targeting](img/manual_row_selection_4.png)
+![Result of HTML and CSS wrong targeting](img/manual_row_selection_4_2.png)
 
 The solution here is to use the HTML attribute selector "class*=" which means "whose class contains the text ...". This is equivalent to writing :
 
