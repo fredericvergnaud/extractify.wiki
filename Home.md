@@ -125,21 +125,65 @@ Here you can:
 ## 6. Adding a lower level _via_ depth links
 
 In order to add a lower level, you must first collect links to this lower level: these are depth links.
-By clicking on "Add depth link", the selection procedure is the same as for a column, in automatic or manual mode, except that you are restricted to selecting a hyperlink.
+By clicking on the "Add depth link" button within a row line, the selection procedure is the same as for a column, in automatic or manual mode, except that you are restricted to selecting an hyperlink.
+
+![Add deeper links](img/add_deeper_links.png)
+
+![Add deeper links](img/add_deeper_links_2.png)
+
+![Add deeper links](img/add_deeper_links_3.png)
+
 Once you have collected your depth links, click on "Add level", taking care to select a url that will point to a page containing pagination links if you expect to find any:
 
-![Create a lower level from a hyperlink](http://www.csi.mines-paristech.fr/extractify/009_create_new_level_2.png)
+![Create a lower level from a hyperlink](img/add_level.png)
 
-Choose a url to a lower level among the collected urls, then click on "Select this url" to display the dialog for adding a lower level:
+![Create a lower level from a hyperlink](img/add_level_2.png)
 
-![Create a lower level : choose the level type](http://www.csi.mines-paristech.fr/extractify/009_create_new_level_3.png)
-![Create a lower level : new level created](http://www.csi.mines-paristech.fr/extractify/010_new_level_created.png)
+Choose an url to a lower level among the collected urls, then click on "Select this url" to display the dialog for adding a lower level:
+
+![Create a lower level : choose the level type](img/add_level_3.png)
+
+![Create a lower level : new level created](img/add_level_4.png)
 
 ## 7. Adding a pagination
 
 You may want to scrape pages of the same level, but located at different addresses accessible via pagination links. You can do this by clicking on "Select Pagination" which follows the same principle as adding rows or columns, either automatically or manually.
 
-## 7. Appendices
+![Add pagination](img/add_pagination.png)
+
+![Add pagination](img/add_pagination_2.png)
+
+![Add pagination](img/add_pagination_3.png)
+
+## 8. Adding a custom pagination
+
+For some reason, pagination elements are difficult to select on a web page. It may be useful to use the custom pagination selection feature.
+On a website, the pagination addresses are visible in the bottom left of your browser when you hover your mouse over the links.
+[PNG]
+You can also inspect the HTML structure using the inspector
+[PNG].
+These addresses are mostly formed as follows:
+-    a url in the form of a character string consisting of the protocol (in our example `https://`), the domain (`forum.openstreetmap.org`) and the path to the page to be viewed (`/viewforum.php`).
+-    a variable indicating the page number to be displayed. In our example, it is `p=2`, `p=3`, `p=221` ...etc.
+
+Click on "Select a custom pagination".
+[PNG]
+The dialog of custom pagination selection opens. Entering a custom pagination selection works as follows. You must enter :
+-    the constant url
+-    the variable in the form ****
+-    the start number of the pagination
+-    the gap number between two pages
+-    the end number of the pagination
+
+This gives for our example :
+
+<!-- ![Add pagination](img/add_pagination.png)
+
+![Add pagination](img/add_pagination_2.png)
+
+![Add pagination](img/add_pagination_3.png) -->
+
+## 9. Appendices
 
 Extractify supports selectors identical to CSS (or jquery):
 
