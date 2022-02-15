@@ -158,11 +158,12 @@ You may want to scrape pages of the same level, but located at different address
 ## 8. Adding a custom pagination
 
 For some reason, pagination elements are difficult to select on a web page. It may be useful to use the custom pagination selection feature.
+
 On a website, the pagination addresses are visible in the bottom left of your browser when you hover your mouse over the links.
 
 ![Add custom pagination](img/add_custom_pagination.png)
 
-You can also inspect the HTML structure using the inspector
+You can also inspect the HTML structure using the inspector.
 
 ![Add custom pagination](img/add_custom_pagination_2.png)
 
@@ -171,7 +172,9 @@ These addresses are mostly formed as follows:
 -    a variable indicating the page number to be displayed. In our example, it is `p=2`, `p=3`, `p=221` ...etc.
 
 Click on "Select a custom pagination".
-[PNG]
+
+![Add custom pagination](img/add_custom_pagination_3.png)
+
 The dialog of custom pagination selection opens. Entering a custom pagination selection works as follows. You must enter :
 -    the constant url
 -    the variable in the form ****
@@ -181,11 +184,7 @@ The dialog of custom pagination selection opens. Entering a custom pagination se
 
 This gives for our example :
 
-<!-- ![Add pagination](img/add_pagination.png)
-
-![Add pagination](img/add_pagination_2.png)
-
-![Add pagination](img/add_pagination_3.png) -->
+![Add custom pagination](img/add_custom_pagination_4.png)
 
 ## 9. Appendices
 
