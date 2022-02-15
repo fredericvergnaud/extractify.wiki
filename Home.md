@@ -4,18 +4,18 @@ Extractify is a free extension for Chromium, developed in JavaScript under Atom,
 
 It allows you to:
 
-* Select structured information on a web page (like tables with rows and columns), by direct selection on the web page, or manual selection by entering HTML tags and related CSS code
-* Select the pagination of pages with the same structure and level
-* Repeat the process as many times as desired for lower levels
-* Scrape the whole selection
-* Finally, obtain a file in json format that can be easily imported in other software, [in L@ME for example](https://github.com/fredericvergnaud/lame).
+*    Select structured information on a web page (like tables with rows and columns), by direct selection on the web page, or manual selection by entering HTML tags and related CSS code
+*    Select the pagination of pages with the same structure and level
+*    Repeat the process as many times as desired for lower levels
+*    Scrape the whole selection
+*    Finally, obtain a file in json format that can be easily imported in other software, [in L@ME for example](https://github.com/fredericvergnaud/lame).
 
 What it does not allow: everything else!
 
 # Manual installation for Chrome
 
-* Go to [Releases](https://github.com/fredericvergnaud/extractify/releases) to download the latest version and unzip it
-* In Chrome adress bar, go to extensions page by typing chrome://extensions/ and load the folder extractify as an unpacked extension
+*    Go to [Releases](https://github.com/fredericvergnaud/extractify/releases) to download the latest version and unzip it
+*    In Chrome adress bar, go to extensions page by typing chrome://extensions/ and load the folder extractify as an unpacked extension
 
 # Usage
 
@@ -35,9 +35,9 @@ Using such a typical example of its use, you will start by running Extractify on
 Each link on this page, leading to each forum, will be a link to a lower level (level -1) of that forum. This lower level will display the topics.
 Then each link to each topic will itself be a link to a lower level (level -2) of that topic. This lower level will display the messages.
 Thus, scrapping a web page displaying links to forums will be like scrapping 3 levels of depth:
-1) Level 0 : the page displaying the forums, from which, in addition to the forum link, we can extract the forum title, its number of views, its number of responses...etc.
-2) Level -1 : the pages displaying the topics of these forums, from which, in addition to the topic links, we will be able to extract the title of the topic, its number of views, its number of responses ...etc.
-3) Level -2 : the pages displaying the messages of these topics, from which we can extract the author's name, the date of the message, the message ...etc.
+1)    Level 0 : the page displaying the forums, from which, in addition to the forum link, we can extract the forum title, its number of views, its number of responses...etc.
+2)    Level -1 : the pages displaying the topics of these forums, from which, in addition to the topic links, we will be able to extract the title of the topic, its number of views, its number of responses ...etc.
+3)    Level -2 : the pages displaying the messages of these topics, from which we can extract the author's name, the date of the message, the message ...etc.
 
 ## 2. Presentation of the interface
 
@@ -50,11 +50,11 @@ Click on the plugin icon in the chromium extension bar:
 
 The plugin opens on the dialog for adding level 0. You can:
 
-1) Add a level: then enter a level type (required) and click on "Select this level type":
+1)    Add a level: then enter a level type (required) and click on "Select this level type":
 
 ![Select a level type](img/select_level_type.png)
 
-2) Or open a json file previously saved with Extractify: Click on "Cancel" then on "deJSONize" and select the desired file.
+2)    Or open a json file previously saved with Extractify: Click on "Cancel" then on "deJSONize" and select the desired file.
 
 ## 4. Adding rows
 
@@ -68,7 +68,7 @@ It opens the selection row dialog.
 
 When the dialog opens, you can:
 
-1) Click directly on the "Add row" button to select the lines automatically: then move your mouse over the web page of your browser and select a line by clicking a highlighted area when hovering over the HTML structure of the page:
+1)    Click directly on the "Add row" button to select the lines automatically: then move your mouse over the web page of your browser and select a line by clicking a highlighted area when hovering over the HTML structure of the page:
 
 ![Select a row automatically](img/automatic_row_selection.png)
 
@@ -80,7 +80,7 @@ And the Extractify interface is updated:
 
 ![Automatically selected row : effects on Extractify](img/automatic_row_selection_3.png)
 
-2) Or Enter a CSS selector and click on "Add row" to select the lines manually. In this case, you can use the Chromium HTML inspector you find by right-clicking on the element you are looking for, then "Inspect":
+2)    Or Enter a CSS selector and click on "Add row" to select the lines manually. In this case, you can use the Chromium HTML inspector you find by right-clicking on the element you are looking for, then "Inspect":
 
 ![Inspect webpage HTML and CSS structure](img/manual_row_selection.png)
 
@@ -115,8 +115,8 @@ Then enter a column title.
 ![Adding colums](img/add_column_2.png)
 
 Here you can:
-1) Click directly on the "Add column" button to select the columns automatically;
-2) Enter the CSS selector and click on "Add column" to select the columns manually.
+1)    Click directly on the "Add column" button to select the columns automatically;
+2)    Enter the CSS selector and click on "Add column" to select the columns manually.
 
 ![Columns added](img/add_column_3.png)
 
@@ -159,11 +159,15 @@ You may want to scrape pages of the same level, but located at different address
 
 For some reason, pagination elements are difficult to select on a web page. It may be useful to use the custom pagination selection feature.
 On a website, the pagination addresses are visible in the bottom left of your browser when you hover your mouse over the links.
-[PNG]
+
+![Add custom pagination](img/add_custom_pagination.png)
+
 You can also inspect the HTML structure using the inspector
-[PNG].
+
+![Add custom pagination](img/add_custom_pagination_2.png)
+
 These addresses are mostly formed as follows:
--    a url in the form of a character string consisting of the protocol (in our example `https://`), the domain (`forum.openstreetmap.org`) and the path to the page to be viewed (`/viewforum.php`).
+-    an url in the form of a character string consisting of the protocol (in our example `https://`), the domain (`forum.openstreetmap.org`) and the path to the page to be viewed (`/viewforum.php`).
 -    a variable indicating the page number to be displayed. In our example, it is `p=2`, `p=3`, `p=221` ...etc.
 
 Click on "Select a custom pagination".
