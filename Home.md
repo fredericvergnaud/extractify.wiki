@@ -176,13 +176,11 @@ Click on "Select a custom pagination".
 ![Add custom pagination](img/add_custom_pagination_3.png)
 
 The dialog of custom pagination selection opens. Entering a custom pagination selection works as follows. You must enter :
--    the constant url
--    the variable in the form ****
--    the start number of the pagination
--    the gap number between two pages
--    the end number of the pagination
-
-This gives for our example :
+-    the constant url : `https://forum.openstreetmap.org/viewforum.php?id=56&p=`
+-    4 stars representing the variable : `****`
+-    the start number of the pagination : `2`
+-    the step number between two pages : `1`
+-    the end number of the pagination : `1`
 
 ![Add custom pagination](img/add_custom_pagination_4.png)
 
