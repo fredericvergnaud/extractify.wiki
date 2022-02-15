@@ -180,7 +180,7 @@ The dialog of custom pagination selection opens. Entering a custom pagination se
 -    4 stars representing the variable : `****`
 -    the start number of the pagination : `2`
 -    the step number between two pages : `1`
--    the end number of the pagination : `1`
+-    the end number of the pagination : `9`
 
 ![Add custom pagination](img/add_custom_pagination_4.png)
 
