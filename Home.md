@@ -186,9 +186,35 @@ You must enter :
 
 ![Add custom pagination](img/add_custom_pagination_4_2.png)
 
-## 9. Appendices
+## 9. Scraping
 
-Extractify supports selectors identical to CSS (or jquery):
+Extractify provides 2 options for scraping:
+
+-    `Request latency`: it is possible that scraping a website overloads the server that hosts it due to a too high frequency of requests. This setting allows you to add a time gap between scraping requests.
+
+-    `Scrap pages in its own tab` : on some dynamic websites, you have to scroll the page to display the whole information. Since Extractify's scraping is done by default in a new tab, which cancels a previous scroll, this option allows you to launch the scraping directly in the tab you used to make a selection by scrolling.
+
+![Scraping options](img/scraping_options.png)
+
+Once you have set the options, click on the `Scrap` button to scrap the information contained in the website elements you have selected.
+
+![Scrap](img/scrap.png)
+
+A new tab will open to allow you to monitor the progress of the scraping. At the same time, within Extractify you can see a counter of the objects you have defined.
+
+![Scrap](img/scrap_2.png)
+
+At the end of the scraping, the browser tab will close.
+
+## 10. Scraping TIPS
+
+-    Some pages may freeze when loading: refreshing or stopping the loading of the page will unblock the scraping.
+
+-    Remember to save your work regularly by clicking on the `JSONize` button. This file can also be modified at will.
+
+## 11. Appendices
+
+Extractify supports CSS selector. See [here](https://www.w3schools.com/cssref/css_selectors.asp) for a complete description.
 
 ### Selector overview
 
