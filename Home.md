@@ -184,7 +184,7 @@ You must enter :
 -    the step number between two pages : `1`
 -    the end number of the pagination : `9`
 
-![Add custom pagination](img/add_custom_pagination_4.png)
+![Add custom pagination](img/add_custom_pagination_4_2.png)
 
 ## 9. Appendices
 
