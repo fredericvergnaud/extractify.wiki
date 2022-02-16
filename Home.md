@@ -210,7 +210,7 @@ At the end of the scraping, the browser tab will close.
 
 -    Some pages may freeze when loading: refreshing or stopping the loading of the page will unblock the scraping.
 
--    Remember to save your selection work regularly by clicking on the `JSONize` button. This file can also be modified at will, then imported in Etractify using the `DeJSONize` button.
+-    Remember to save your selection work regularly by clicking on the `JSONize` button. This file can also be modified at will, then imported in Extractify using the `DeJSONize` button.
 
 ## 11. Appendices
 
